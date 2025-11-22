@@ -1,0 +1,13 @@
+body {
+    font-family: Arial;
+    padding: 30px;
+    background-color: #d8f2ff; /* Celeste claro */
+}
+
+#lista {
+    font-size: 20px;
+}
+
+#lista li {
+    color: blue;
+}
